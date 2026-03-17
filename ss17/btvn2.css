@@ -1,0 +1,57 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+    background-color: #d6d3d2;
+}
+main{
+width: 600px;
+    text-align: center;
+    background-color: #fff;
+    border-bottom-left-radius: 16px;
+    border-bottom-right-radius: 16px;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+}
+.title {
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    background-color: #D43030;
+    color: #fff;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+.list_toDo {
+}
+.footer {
+    color: #958A82;
+    border-top: #d6d3d2 1px solid;
+    padding-top: 5px;
+    border-bottom-left-radius: 16px;
+    border-bottom-right-radius: 16px;
+    height: 40px;
+    line-height: 40px;
+}
+
+.todo_item{
+    border-radius: 10px;
+    background-color: #FFFEE7;
+    border-left: #CE8425 4px solid;
+    height: 40px;
+    line-height: 40px;
+    margin-bottom: 5px;
+    transition: 1s;
+}
+.todo_item:hover{
+    transform: translateY(5px);
+}
